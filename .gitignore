@@ -33,3 +33,4 @@ prod_artifacts
 wheelhouse
 whoosh_index
 xml_output
+config.bat
